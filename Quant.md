@@ -3,19 +3,6 @@
 
 ---
 
-## ⚠️ REALITY CHECK
-
-| Metric | Typical Quant Hire | This Bootcamp |
-|--------|-------------------|---------------|
-| **Time** | 2-4 years full-time | 3 months part-time |
-| **Math** | PhD-level stochastic calc | Core intuition + implementation |
-| **Code** | Production C++/Python | Clean Python, tested, documented |
-| **Output** | 3-5 original research projects | **2 polished projects + 1 replication** |
-| **Result** | Job-ready researcher | **Strong Quant Dev applicant / Research intern candidate** |
-
-**This gets you a portfolio that gets interviews for Quant Developer roles. Researcher roles need more time. Treat this as Phase 1.**
-
----
 
 ## 👥 TEAM PROTOCOL (Two Friends)
 
